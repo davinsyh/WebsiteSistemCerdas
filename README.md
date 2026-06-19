@@ -125,13 +125,13 @@ selected_model: random_forest
 
 Metrik hold-out test set pada artifact terakhir:
 
-| Metrik | Nilai |
-| --- | ---: |
-| Accuracy | 0.9875 |
+| Metrik    |  Nilai |
+| --------- | -----: |
+| Accuracy  | 0.9875 |
 | Precision | 0.9804 |
-| Recall | 1.0000 |
-| F1-score | 0.9901 |
-| ROC-AUC | 1.0000 |
+| Recall    | 1.0000 |
+| F1-score  | 0.9901 |
+| ROC-AUC   | 1.0000 |
 
 Confusion matrix memakai urutan label `["ckd", "notckd"]`:
 
@@ -267,6 +267,9 @@ File utama yang dihasilkan:
 
 ```powershell
 uvicorn app.main:app --reload --port 8000
+
+Jika perintah uvicorn tidak ditemukan, coba gunakan:
+python -m uvicorn app.main:app --reload
 ```
 
 Buka browser:
@@ -327,8 +330,8 @@ Contoh response:
   "prediction": "notckd",
   "probability": 0.98,
   "top_features": [
-    {"feature": "specific_gravity", "importance": 0.0194},
-    {"feature": "serum_creatinine", "importance": 0.0156}
+    { "feature": "specific_gravity", "importance": 0.0194 },
+    { "feature": "serum_creatinine", "importance": 0.0156 }
   ],
   "disclaimer": "Educational screening only; not a medical diagnosis."
 }
